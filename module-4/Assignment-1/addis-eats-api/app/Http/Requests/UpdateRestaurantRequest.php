@@ -14,7 +14,7 @@ class UpdateRestaurantRequest extends FormRequest
     {
         return true;
     }
-    protected function prepartionForValidation(): void
+    protected function prepareForValidation(): void
     {
         if ($this->has('name')&& is_string($this->name)){
             $this->merge(['name'=>$this->string('name')->trim()->toString(),]);
