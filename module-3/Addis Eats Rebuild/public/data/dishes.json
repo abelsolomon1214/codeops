@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "Shiro",
+    "category": "Vegetarian",
+    "price": 180,
+    "image": "/images/shiro.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Tibs",
+    "category": "Meat",
+    "price": 350,
+    "image": "/images/tibs.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Beyaynetu",
+    "category": "Vegetarian",
+    "price": 250,
+    "image": "/images/beyaynetu.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Doro Wot",
+    "category": "Meat",
+    "price": 450,
+    "image": "/images/doro-wet.jpg"
+  }
+]
